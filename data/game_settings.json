@@ -1,0 +1,1808 @@
+{
+  "player": {
+	"speed": 240,
+	"radius": 16,
+	"spawn": [
+	  640,
+	  410
+	],
+	"max_health": 100,
+	"hit_protection_seconds": 0.75
+  },
+  "room": {
+	"left": 40,
+	"top": 180,
+	"width": 1200,
+	"height": 540,
+	"wall_thickness": 24,
+	"dance_floor": [
+	  260,
+	  440,
+	  610,
+	  260
+	],
+	"safe_areas": [
+	  {
+		"position": [
+		  640,
+		  280
+		],
+		"radius": 145
+	  },
+	  {
+		"position": [
+		  300,
+		  340
+		],
+		"radius": 95
+	  },
+	  {
+		"position": [
+		  130,
+		  420
+		],
+		"radius": 95
+	  },
+	  {
+		"position": [
+		  125,
+		  650
+		],
+		"radius": 100
+	  },
+	  {
+		"position": [
+		  1040,
+		  510
+		],
+		"radius": 290
+	  }
+	],
+	"safe_areas_enabled": false,
+	"checkerboard": {
+	  "tile_size": 60,
+	  "color_a": "000000",
+	  "color_b": "ffffff"
+	},
+	"floor_style": "lounge",
+	"lounge_floor": {
+	  "base_color": "211b26",
+	  "seam_color": "2c2431",
+	  "board_height": 72,
+	  "board_length": 240,
+	  "stage_color": "452337",
+	  "stage_trim": "b45b9c"
+	},
+	"club_lights": {
+	  "active_areas": [
+		"main",
+        "vip"
+	  ],
+	  "cycle_seconds": 8,
+	  "sweep_distance": 100,
+	  "opacity": 0.13,
+	  "radius": 110,
+	  "spots": [
+		{
+		  "position": [
+			430,
+			550
+		  ],
+		  "color": "a856dc"
+		},
+		{
+		  "position": [
+			800,
+			530
+		  ],
+		  "color": "e365b5"
+		}
+	  ]
+	},
+	"transitions": {
+	  "fade_out_seconds": 0.1,
+	  "fade_in_seconds": 0.16,
+	  "door_step_seconds": 0.1,
+	  "arrival_step_pixels": 24,
+	  "title_hold_seconds": 0.25,
+	  "maximum_darkness": 0.55
+	}
+  },
+  "weapon": {
+	"active": true,
+	"damage": 20,
+	"projectile_speed": 650,
+	"projectile_radius": 4,
+	"projectile_lifetime": 2,
+	"keyboard_shots_per_second": 4,
+	"upgrade": {
+	  "display_name": "Hellfire tuning",
+	  "price": 0,
+	  "damage": 30,
+	  "required_enemy_ids": [
+		"vip_bouncer",
+		"suite_one_shadow_host",
+		"suite_two_evil_customer",
+		"suite_two_guard_1",
+		"suite_two_guard_2",
+        "suite_two_guard_3"
+	  ]
+	}
+  },
+  "earnings": {
+	"active": true,
+	"escape_goal": 500,
+	"pickup": {
+	  "id": "room1_unpaid_bundle",
+	  "amount": 100,
+	  "position": [
+		340,
+		530
+	  ],
+	  "collect_distance": 48,
+	  "interact_distance": 80
+	}
+  },
+  "enemies": {
+	"bouncer": {
+	  "active": true,
+	  "health": 240,
+	  "speed": 125,
+	  "radius": 18,
+	  "stop_distance": 48,
+	  "spawn": [
+		350,
+		620
+	  ],
+	  "practice_area": [
+		40,
+		180,
+		1200,
+		540
+	  ],
+	  "id": "main_floor_bouncer",
+	  "hit_flash_seconds": 0.12,
+	  "attack_range": 90,
+	  "windup_seconds": 0.45,
+	  "recovery_seconds": 0.65,
+	  "attack_damage": 15,
+	  "strike_seconds": 0.2,
+	  "activation_story_flag": "bouncer_awake",
+	  "customer_alert_distance": 140
+	},
+	"phantom": {
+	  "active": false,
+	  "health": 40,
+	  "speed": 0,
+	  "projectile_damage": 10,
+	  "shots_per_second": 0.5
+	},
+	"shadow_host": {
+	  "id": "suite_one_shadow_host",
+	  "health": 300,
+	  "position": [
+		900,
+		430
+	  ],
+	  "radius": 22,
+	  "activation_distance": 600,
+	  "entry_seconds": 1.2,
+	  "warning_seconds": 0.8,
+	  "recovery_seconds": 1.2,
+	  "warning_length": 560,
+	  "visual_height": 58,
+	  "projectile_speed": 360,
+	  "projectile_damage": 20,
+	  "projectile_radius": 8,
+	  "projectile_lifetime": 6,
+	  "move_speed": 145,
+	  "preferred_distance": 220,
+	  "arena": [
+		40,
+		180,
+		1200,
+		540
+	  ],
+	  "beam_seconds": 0.4,
+	  "beam_damage": 25,
+	  "beam_width": 26,
+	  "visual_body_half_width": 28
+	},
+	"vip_bouncer": {
+	  "active": true,
+	  "health": 320,
+	  "speed": 155,
+	  "radius": 18,
+	  "stop_distance": 48,
+	  "spawn": [
+		700,
+		540
+	  ],
+	  "practice_area": [
+		40,
+		180,
+		1200,
+		540
+	  ],
+	  "id": "vip_bouncer",
+	  "hit_flash_seconds": 0.12,
+	  "attack_range": 90,
+	  "windup_seconds": 0.35,
+	  "recovery_seconds": 0.65,
+	  "attack_damage": 20,
+	  "strike_seconds": 0.2,
+	  "activation_story_flag": "vip_bouncer_awake",
+	  "customer_alert_distance": 140,
+	  "guide_name": "Luna"
+	},
+	"evil_customer": {
+	  "active": true,
+	  "health": 360,
+	  "speed": 160,
+	  "radius": 18,
+	  "stop_distance": 48,
+	  "spawn": [
+		700,
+		540
+	  ],
+	  "practice_area": [
+		40,
+		180,
+		1200,
+		540
+	  ],
+	  "id": "suite_two_evil_customer",
+	  "hit_flash_seconds": 0.12,
+	  "attack_range": 90,
+	  "windup_seconds": 0.4,
+	  "recovery_seconds": 0.65,
+	  "attack_damage": 20,
+	  "strike_seconds": 0.2,
+	  "activation_story_flag": "suite_two_enemy_awake",
+	  "customer_alert_distance": 140,
+	  "guide_name": "the customer"
+	},
+	"house_mom": {
+	  "active": true,
+	  "health": 260,
+	  "speed": 150,
+	  "radius": 18,
+	  "stop_distance": 48,
+	  "spawn": [
+		500,
+		510
+	  ],
+	  "practice_area": [
+		40,
+		180,
+		1200,
+		540
+	  ],
+	  "id": "vip_house_mom",
+	  "hit_flash_seconds": 0.12,
+	  "attack_range": 90,
+	  "windup_seconds": 0.5,
+	  "recovery_seconds": 0.65,
+	  "attack_damage": 20,
+	  "strike_seconds": 0.2,
+	  "activation_story_flag": "house_mom_awake",
+	  "customer_alert_distance": 140,
+	  "guide_name": "Miss Velvet",
+	  "coat_color": "702852"
+	}
+  },
+  "aiming": {
+	"marker_distance": 38,
+	"marker_radius": 4,
+	"line_width": 2
+  },
+  "presentation": {
+	"character_height": 128,
+	"weapon_height": 87,
+	"skin_color": "603b2b",
+	"outfit_color": "943cdb",
+	"hair_base_color": "17121f",
+	"hair_accent_color": "bb58ef",
+	"combat_feedback": {
+	  "hit_color": [
+		3.0,
+		2.5,
+		3.0,
+		1.0
+	  ],
+	  "defeat_seconds": 0.45,
+	  "defeat_radius": 52,
+	  "defeat_text": "BANISHED"
+	},
+	"combat_body_height": 112,
+	"weapon_hand_x": 25,
+	"standing_art_path": "res://assets/characters/protagonist/standing-design-v3.png",
+	"aiming_art": {
+	  "front_path": "res://assets/characters/protagonist/gun-ready-front-v1.png",
+	  "back_path": "res://assets/characters/protagonist/gun-ready-back-v1.png",
+	  "front_hand": [
+		25,
+		-87
+	  ],
+	  "back_hand": [
+		25,
+		-87
+	  ],
+	  "back_threshold": -0.35,
+	  "horizontal_threshold": 0.2
+	}
+  },
+  "customer": {
+	"active": true,
+	"payment": 200,
+	"interaction_distance": 80,
+	"position": [
+	  1000,
+	  510
+	],
+	"reward_id": "room1_customer_offer",
+	"dialogue": {
+	  "speaker": "Customer A — friendly",
+	  "offer_line": "Hi. Would you like to dance? I can pay $%d. No pressure.",
+	  "payment_note": "Accept: +$200, -0 stamina. Lower stamina slows movement. Decline: no cost.",
+	  "accept_line": "Sounds good. Pay first.",
+	  "decline_line": "No, baby. Not tonight."
+	},
+	"display_name": "Customer A",
+	"outfit_color": "258d85",
+	"seated": true,
+	"blocking_enemy_id": "",
+	"blocked_dialogue": {
+	  "speaker": "Customer A — friendly",
+	  "message": "I'd like a dance, but that possessed bouncer won't let anyone work. Clear him out first—then we can agree on payment.",
+	  "accept_line": "I'll handle him.",
+	  "decline_line": "I'll come back."
+	},
+	"stamina_cost": 0
+  },
+  "testing": {
+	"damage_key_enabled": true,
+	"damage_per_press": 20,
+	"level_menu_enabled": true,
+	"level_presets": [
+	  {
+		"id": "main",
+		"label": "Main floor — fresh start",
+		"description": "Movement, Angel, customers and first bouncer.",
+		"scene": "res://scenes/room.tscn",
+		"spawn": [
+		  640,
+		  410
+		]
+	  },
+	  {
+		"id": "vip",
+		"label": "VIP — start Level 2",
+		"description": "Level 1 completed; meet Luna and play VIP normally.",
+		"scene": "res://scenes/vip_room.tscn",
+		"spawn": [
+		  250,
+		  410
+		]
+	  },
+	  {
+		"id": "suite_one",
+		"label": "Suite 1 — shadow host",
+		"description": "VIP requirements prepared; fight the ranged monster.",
+		"scene": "res://scenes/vip_suite_one.tscn",
+		"spawn": [
+		  250,
+		  410
+		]
+	  },
+	  {
+		"id": "suite_two",
+		"label": "Suite 2 — rescue Nia",
+		"description": "Suite 1 completed; confront the four captors.",
+		"scene": "res://scenes/vip_suite_two.tscn",
+		"spawn": [
+		  250,
+		  410
+		]
+	  },
+	  {
+		"id": "vip_house_mom",
+		"label": "VIP — house mom ready",
+		"description": "VIP bouncer cleared; test Miss Velvet’s optional choices.",
+		"scene": "res://scenes/vip_room.tscn",
+		"spawn": [
+		  1040,
+		  560
+		]
+	  },
+	  {
+		"id": "vip_celebration",
+		"label": "VIP — Honey celebration ready",
+		"description": "VIP bouncer, both suites and house mom cleared; watch Honey’s show.",
+		"scene": "res://scenes/vip_room.tscn",
+		"spawn": [
+		  450,
+		  500
+		]
+	  },
+	  {
+		"id": "office",
+		"label": "7. Level 3 — manager’s office",
+		"description": "VIP completed; upgraded gun. Customers, manager and escape.",
+		"scene": "res://scenes/office.tscn",
+		"spawn": [
+		  200,
+		  450
+		]
+	  }
+	]
+  },
+  "bar": {
+	"active": true,
+	"position": [
+	  640,
+	  280
+	],
+	"interaction_distance": 85,
+	"healing": {
+	  "price": 20,
+	  "heal_amount": 30
+	},
+	"stamina": {
+	  "name": "Second Wind",
+	  "price": 15,
+	  "restore_amount": 30
+	}
+  },
+  "progression": {
+	"vip_key": {
+	  "id": "vip_key",
+	  "display_name": "VIP KEY",
+	  "collect_distance": 38
+	},
+	"vip_door": {
+	  "id": "main_to_vip",
+	  "required_key": "vip_key",
+	  "name": "VIP DOOR",
+	  "position": [
+		1180,
+		350
+	  ],
+	  "interaction_distance": 90,
+	  "locked_message": "Defeat the bouncer and collect his gold key.",
+	  "unlocked_message": "E: enter VIP",
+	  "target_scene": "res://scenes/vip_room.tscn",
+	  "arrival_position": [
+		250,
+		410
+	  ],
+	  "label_offset": [
+		-195,
+		-165
+	  ],
+	  "require_night_goal": true
+	}
+  },
+  "additional_customers": [
+	{
+	  "active": true,
+	  "payment": 200,
+	  "interaction_distance": 80,
+	  "position": [
+		960,
+		330
+	  ],
+	  "reward_id": "room1_customer_b",
+	  "dialogue": {
+		"speaker": "Customer B — friendly",
+		"offer_line": "I practiced a smooth line, then forgot it. Can $%d buy a dance?",
+		"payment_note": "Accept: +$200, -0 stamina. Lower stamina slows movement. Decline: no cost.",
+		"accept_line": "The price works. Pay first.",
+		"decline_line": "I'm going to pass. Take care."
+	  },
+	  "display_name": "Customer B",
+	  "outfit_color": "477dba",
+	  "seated": true,
+	  "blocking_enemy_id": "",
+	  "blocked_dialogue": {
+		"speaker": "Customer B — friendly",
+		"message": "I'd like a dance, but that possessed bouncer won't let anyone work. Clear him out first—then we can agree on payment.",
+		"accept_line": "I'll handle him.",
+		"decline_line": "I'll come back."
+	  },
+	  "stamina_cost": 0
+	},
+	{
+	  "active": true,
+	  "payment": 150,
+	  "interaction_distance": 80,
+	  "position": [
+		1000,
+		670
+	  ],
+	  "reward_id": "room1_customer_c",
+	  "dialogue": {
+		"speaker": "Customer C — friendly",
+		"offer_line": "You'd look prettier if you smiled. I've got $%d—make it worth my time.",
+		"payment_note": "Accept: +$150, -20 stamina. Lower stamina slows movement. Decline: no cost.",
+		"accept_line": "My work has a price. Pay first.",
+		"decline_line": "Keep the attitude. I'll pass."
+	  },
+	  "display_name": "Customer C",
+	  "outfit_color": "ac8549",
+	  "seated": true,
+	  "blocking_enemy_id": "",
+	  "blocked_dialogue": {
+		"speaker": "Customer C — friendly",
+		"message": "I'd like a dance, but that possessed bouncer won't let anyone work. Clear him out first—then we can agree on payment.",
+		"accept_line": "I'll handle him.",
+		"decline_line": "I'll come back."
+	  },
+	  "stamina_cost": 20
+	},
+	{
+	  "active": true,
+	  "payment": 150,
+	  "interaction_distance": 80,
+	  "position": [
+		125,
+		650
+	  ],
+	  "reward_id": "room1_customer_d",
+	  "dialogue": {
+		"speaker": "Customer D — friendly",
+		"offer_line": "A woman with a gun? Cute. Bet you'd rather dance. I've got $%d.",
+		"payment_note": "Accept: +$150, -20 stamina. Lower stamina slows movement. Decline: no cost.",
+		"accept_line": "Keep it professional. Pay first.",
+		"decline_line": "Not for you. Good night."
+	  },
+	  "display_name": "Customer D",
+	  "outfit_color": "789653",
+	  "seated": true,
+	  "blocking_enemy_id": "",
+	  "blocked_dialogue": {
+		"speaker": "Customer D — friendly",
+		"message": "I'd like a dance, but that possessed bouncer won't let anyone work. Clear him out first—then we can agree on payment.",
+		"accept_line": "I'll handle him.",
+		"decline_line": "I'll come back."
+	  },
+	  "stamina_cost": 20
+	}
+  ],
+  "friendly_dancer": {
+	"active": true,
+	"display_name": "Angel",
+	"position": [
+	  300,
+	  340
+	],
+	"interaction_distance": 75,
+	"dialogue": {
+	  "speaker": "Angel — your girl",
+	  "message": "Girl, that possessed bouncer is keeping us out of VIP. Watch your back while you get paid—step out of his slam and shoot while he rests. We need his key and $500 recovered before going upstairs.",
+	  "accept_line": "I'm getting our money. Stay safe.",
+	  "decline_line": "I'll see you around."
+	},
+	"watched_enemy_id": "main_floor_bouncer",
+	"victory_dialogue": {
+	  "speaker": "Angel — cheering you on",
+	  "message": "Girl, you did it! That bouncer is down. Grab his key and keep working toward our $500—VIP is next.",
+	  "accept_line": "We got this. Stay safe.",
+	  "decline_line": "I'll be back for you."
+	},
+	"celebration_line": "Girl, you did it! That bouncer is down. We've got a way forward!",
+	"celebration_seconds": 5,
+	"guides_player": true,
+	"outfit_color": "55b8df",
+	"hair_style": "bun",
+	"hair_color": "21171b",
+	"hair_accent_color": "6b435b"
+  },
+  "obstacles": {
+	"poles": [
+	  {
+		"position": [
+		  560,
+		  570
+		],
+		"base_radius": 28,
+		"height": 190,
+		"shaft_radius": 5,
+		"interaction_distance": 82,
+		"clear_enemy_id": "main_floor_bouncer"
+	  }
+	],
+	"tables": [
+	  {
+		"position": [
+		  1090,
+		  510
+		],
+		"base_radius": 30
+	  },
+	  {
+		"position": [
+		  1050,
+		  330
+		],
+		"base_radius": 30
+	  },
+	  {
+		"position": [
+		  1090,
+		  670
+		],
+		"base_radius": 30
+	  },
+	  {
+		"position": [
+		  190,
+		  650
+		],
+		"base_radius": 30
+	  },
+	  {
+		"position": [
+		  540,
+		  340
+		],
+		"base_radius": 18,
+		"furniture_style": "stool"
+	  },
+	  {
+		"position": [
+		  740,
+		  340
+		],
+		"base_radius": 18,
+		"furniture_style": "stool"
+	  }
+	]
+  },
+  "story": {
+	"opening_thought": "Hmm… ready to start my night. Let me go talk to my girl Angel."
+  },
+  "additional_dancers": [
+	{
+	  "active": true,
+	  "display_name": "Jade",
+	  "position": [
+		130,
+		420
+	  ],
+	  "interaction_distance": 75,
+	  "dialogue": {
+		"speaker": "Jade — fellow dancer",
+		"message": "Girlll, that bouncer won't let us into VIP! Go talk to Angel—helppp!",
+		"accept_line": "I'll check on her.",
+		"decline_line": "Stay safe, Jade."
+	  },
+	  "watched_enemy_id": "main_floor_bouncer",
+	  "victory_dialogue": {
+		"speaker": "Jade — fellow dancer",
+		"message": "You got that bouncer! Angel saw the whole thing. Don't leave that gold key behind.",
+		"accept_line": "I'm heading to VIP.",
+		"decline_line": "I'll see you soon."
+	  },
+	  "celebration_line": "Girl, you did it! That bouncer is down. We've got a way forward!",
+	  "celebration_seconds": 5,
+	  "guides_player": false,
+	  "outfit_color": "c573ac",
+	  "after_briefing_dialogue": {
+		"speaker": "Jade — fellow dancer",
+		"message": "Girlll, I know Angel told you—that bouncer won't let us into VIP. Helppp!",
+		"accept_line": "Girl, I'm on it.",
+		"decline_line": "Stay right here."
+	  },
+	  "hair_style": "long",
+	  "hair_color": "241921",
+	  "hair_accent_color": "ef92c9"
+	},
+	{
+	  "active": true,
+	  "display_name": "Raven",
+	  "position": [
+		830,
+		580
+	  ],
+	  "interaction_distance": 75,
+	  "guides_player": false,
+	  "outfit_color": "58c8a4",
+	  "hair_style": "bob",
+	  "hair_color": "181624",
+	  "hair_accent_color": "657086",
+	  "watched_enemy_id": "main_floor_bouncer",
+	  "dialogue": {
+		"speaker": "Raven — fellow dancer",
+		"message": "Girl, some of these customers are exhausting. Read the offer before you say yes. Second Wind at the bar restores up to 30 stamina for $15. Saying no costs nothing.",
+		"accept_line": "Thanks, girl. I got this.",
+		"decline_line": "Catch you in a minute."
+	  },
+	  "after_briefing_dialogue": {
+		"speaker": "Raven — fellow dancer",
+		"message": "Keep moving when that bouncer winds up! If those rude customers drain your stamina, Second Wind at the bar is $15. You do not owe anyone a dance.",
+		"accept_line": "Thanks, girl. I got this.",
+		"decline_line": "Catch you in a minute."
+	  },
+	  "victory_dialogue": {
+		"speaker": "Raven — fellow dancer",
+		"message": "Girl, finally some breathing room! Check your stamina at the bar, then get that key and our $500 together for VIP.",
+		"accept_line": "Thanks, girl. I got this.",
+		"decline_line": "Catch you in a minute."
+	  }
+	}
+  ],
+  "objectives": {
+	"talk_angel": "Talk to Angel",
+	"recover_earnings": "Recover the unpaid earnings",
+	"defeat_bouncer": "Defeat the possessed bouncer",
+	"collect_key": "Collect the VIP key",
+	"unlock_vip": "Unlock the VIP door",
+	"customer_earnings": "Earn $%d more from customers",
+	"enter_vip": "Enter VIP",
+	"return_main": "Return to the main floor",
+	"claim_gun_upgrade": "Claim your free gun upgrade at the VIP bar",
+	"collect_manager_seal": "Collect the manager’s seal in Suite 2",
+	"recover_suite_two": "Recover the Suite 2 earnings"
+  },
+  "vip_room": {
+	"spawn": [
+	  250,
+	  410
+	],
+	"return_door": {
+	  "id": "vip_to_main",
+	  "required_key": "",
+	  "name": "MAIN FLOOR",
+	  "position": [
+		110,
+		350
+	  ],
+	  "interaction_distance": 90,
+	  "always_open": true,
+	  "target_scene": "res://scenes/room.tscn",
+	  "arrival_position": [
+		1150,
+		450
+	  ],
+	  "unlocked_message": "E: return to main floor",
+	  "locked_message": "",
+	  "label_offset": [
+		-40,
+		-165
+	  ]
+	},
+	"title": "VIP LOUNGE",
+	"floor_color": "251329",
+	"objective": "Explore Private Suite 1 — use E at its door",
+	"dancers": [
+	  {
+		"active": true,
+		"display_name": "Luna",
+		"position": [
+		  360,
+		  430
+		],
+		"outfit_color": "c68deb",
+		"hair_style": "long",
+		"hair_color": "21171b",
+		"hair_accent_color": "c68deb",
+		"guides_player": false,
+		"interaction_distance": 75,
+		"watched_enemy_id": "vip_bouncer",
+		"dialogue": {
+		  "speaker": "Luna — VIP dancer",
+		  "message": "Girl, there is another possessed bouncer upstairs. Earn $300 from the VIP customers and take him down to reach the suites. Talk to Honey before you go—she knows where to recover.",
+		  "accept_line": "Thanks, girl.",
+		  "decline_line": "Catch you in a minute."
+		},
+		"victory_dialogue": {
+		  "speaker": "Luna — VIP dancer",
+		  "message": "You took that bouncer down! Earn $300 from the VIP customers, then check with Honey before you enter the suites.",
+		  "accept_line": "Thanks, girl.",
+		  "decline_line": "Catch you in a minute."
+		},
+		"conversation_flag": "vip_luna_spoken",
+		"wakes_bouncer": true
+	  },
+	  {
+		"active": true,
+		"display_name": "Honey",
+		"position": [
+		  900,
+		  620
+		],
+		"outfit_color": "e9b25c",
+		"hair_style": "bun",
+		"hair_color": "21171b",
+		"hair_accent_color": "e9b25c",
+		"guides_player": false,
+		"interaction_distance": 75,
+		"watched_enemy_id": "vip_bouncer",
+		"dialogue": {
+		  "speaker": "Honey — VIP dancer",
+		  "message": "Girl, you can leave a suite during a fight and return here for health or stamina drinks. The enemies cannot follow you into this lounge. An unfinished suite fight resets when you return, so stock up first! Watch out for the lounge bouncer if he is still alive.",
+		  "accept_line": "Thanks, girl.",
+		  "decline_line": "Catch you in a minute."
+		},
+		"victory_dialogue": {
+		  "speaker": "Honey — VIP dancer",
+		  "message": "Girl, you can leave a suite during a fight and return here for health or stamina drinks. The enemies cannot follow you into this lounge. An unfinished suite fight resets when you return, so stock up first! We cleared the lounge bouncer, so you can catch your breath here.",
+		  "accept_line": "Thanks, girl.",
+		  "decline_line": "Catch you in a minute."
+		},
+		"conversation_flag": "vip_honey_spoken",
+		"celebration_flag": "honey_vip_celebrated",
+		"celebration_dialogue": {
+		  "speaker": "Honey — celebrating",
+		  "message": "Yess girl, we did it! Now we can get our money!",
+		  "accept_line": "Yess! We did that.",
+		  "decline_line": "Let us get paid."
+		}
+	  }
+	],
+	"tables": [
+	  {
+		"position": [
+		  420,
+		  630
+		],
+		"base_radius": 30
+	  },
+	  {
+		"position": [
+		  1090,
+		  490
+		],
+		"base_radius": 30
+	  },
+	  {
+		"position": [
+		  770,
+		  650
+		],
+		"base_radius": 30
+	  },
+	  {
+		"position": [
+		  540,
+		  340
+		],
+		"base_radius": 18,
+		"furniture_style": "stool"
+	  },
+	  {
+		"position": [
+		  740,
+		  340
+		],
+		"base_radius": 18,
+		"furniture_style": "stool"
+	  }
+	],
+	"doors": [
+	  {
+		"id": "vip_suite_one",
+		"name": "PRIVATE SUITE 1",
+		"position": [
+		  1110,
+		  380
+		],
+		"target_scene": "res://scenes/vip_suite_one.tscn",
+		"arrival_position": [
+		  250,
+		  410
+		],
+		"unlocked_message": "E: enter Suite 1",
+		"label_offset": [
+		  -140,
+		  -170
+		],
+		"required_key": "",
+		"always_open": true,
+		"interaction_distance": 90,
+		"locked_message": "",
+		"required_story_flags": {
+		  "vip_honey_spoken": "Talk to Honey about retreating first"
+		},
+		"required_enemy_id": "vip_bouncer",
+		"required_enemy_message": "Defeat the VIP bouncer first",
+		"earnings_reward_ids": [
+		  "vip_customer_a",
+		  "vip_customer_b",
+          "vip_customer_c"
+		],
+		"required_local_earnings": 300,
+		"briefing_flag": "vip_luna_spoken",
+		"briefing_message": "Talk to Luna first"
+	  },
+	  {
+		"id": "vip_suite_two",
+		"name": "PRIVATE SUITE 2",
+		"position": [
+		  1110,
+		  700
+		],
+		"target_scene": "res://scenes/vip_suite_two.tscn",
+		"arrival_position": [
+		  250,
+		  410
+		],
+		"unlocked_message": "E: enter Suite 2",
+		"label_offset": [
+		  -180,
+		  -135
+		],
+		"required_key": "",
+		"always_open": true,
+		"interaction_distance": 90,
+		"locked_message": "",
+		"required_story_flags": {
+		  "vip_honey_spoken": "Talk to Honey about retreating first"
+		},
+		"required_enemy_id": "vip_bouncer",
+		"required_enemy_message": "Defeat the VIP bouncer first",
+		"earnings_reward_ids": [
+		  "vip_customer_a",
+		  "vip_customer_b",
+          "vip_customer_c"
+		],
+		"required_local_earnings": 300,
+		"briefing_flag": "vip_luna_spoken",
+		"briefing_message": "Talk to Luna first",
+		"required_reward_ids": {
+		  "suite_one_withheld_pay": "Recover the Suite 1 earnings first"
+		}
+	  },
+	  {
+		"id": "vip_to_office",
+		"name": "MANAGER’S OFFICE",
+		"position": [
+		  1180,
+		  535
+		],
+		"target_scene": "res://scenes/office.tscn",
+		"arrival_position": [
+		  200,
+		  450
+		],
+		"unlocked_message": "E: enter the office",
+		"label_offset": [
+		  -130,
+		  -165
+		],
+		"required_key": "",
+		"always_open": true,
+		"interaction_distance": 90,
+		"locked_message": "",
+		"required_reward_ids": {
+		  "suite_one_withheld_pay": "Recover the Suite 1 earnings first",
+		  "suite_two_withheld_pay": "Recover the Suite 2 earnings first"
+		},
+		"required_story_flags": {
+		  "nia_rescued": "Rescue Nia first"
+		},
+		"required_collected_keys": {
+		  "manager_seal": "Collect the manager’s seal first"
+		}
+	  }
+	],
+	"decorations": [
+	  {
+		"rect": [
+		  220,
+		  490,
+		  320,
+		  160
+		],
+		"color": "40213f"
+	  },
+	  {
+		"rect": [
+		  820,
+		  480,
+		  320,
+		  200
+		],
+		"color": "40213f"
+	  }
+	],
+	"signs": [
+	  {
+		"position": [
+		  270,
+		  215
+		],
+		"text": "VIP • PRIVATE LOUNGE"
+	  },
+	  {
+		"position": [
+		  935,
+		  240
+		],
+		"text": "PRIVATE SUITES →"
+	  }
+	],
+	"opening_thought": "Hmm… let me speak to Luna to see what is going on in here.",
+	"intro_flag": "vip_intro_seen",
+	"earnings_goal": 300,
+	"customers": [
+	  {
+		"active": true,
+		"payment": 200,
+		"interaction_distance": 80,
+		"position": [
+		  340,
+		  630
+		],
+		"reward_id": "vip_customer_a",
+		"dialogue": {
+		  "speaker": "VIP Customer A — friendly",
+		  "offer_line": "A private dance when you have a moment? I have $%d ready.",
+		  "payment_note": "Accept: +$200, -0 stamina. Declining costs nothing.",
+		  "accept_line": "Pay first. My boundaries stay.",
+		  "decline_line": "Not tonight."
+		},
+		"display_name": "VIP Customer A",
+		"outfit_color": "597abd",
+		"seated": true,
+		"blocking_enemy_id": "",
+		"blocked_dialogue": {
+		  "speaker": "Customer A — friendly",
+		  "message": "I'd like a dance, but that possessed bouncer won't let anyone work. Clear him out first—then we can agree on payment.",
+		  "accept_line": "I'll handle him.",
+		  "decline_line": "I'll come back."
+		},
+		"stamina_cost": 0
+	  },
+	  {
+		"active": true,
+		"payment": 180,
+		"interaction_distance": 80,
+		"position": [
+		  1000,
+		  470
+		],
+		"reward_id": "vip_customer_b",
+		"dialogue": {
+		  "speaker": "VIP Customer B — friendly",
+		  "offer_line": "You set the boundaries. Is $%d alright for a dance?",
+		  "payment_note": "Accept: +$180, -0 stamina. Declining costs nothing.",
+		  "accept_line": "Pay first. My boundaries stay.",
+		  "decline_line": "Not tonight."
+		},
+		"display_name": "VIP Customer B",
+		"outfit_color": "58a69d",
+		"seated": true,
+		"blocking_enemy_id": "",
+		"blocked_dialogue": {
+		  "speaker": "Customer A — friendly",
+		  "message": "I'd like a dance, but that possessed bouncer won't let anyone work. Clear him out first—then we can agree on payment.",
+		  "accept_line": "I'll handle him.",
+		  "decline_line": "I'll come back."
+		},
+		"stamina_cost": 0
+	  },
+	  {
+		"active": true,
+		"payment": 150,
+		"interaction_distance": 80,
+		"position": [
+		  690,
+		  650
+		],
+		"reward_id": "vip_customer_c",
+		"dialogue": {
+		  "speaker": "VIP Customer C — friendly",
+		  "offer_line": "VIP prices and that attitude? Fine, $%d. Impress me.",
+		  "payment_note": "Accept: +$150, -20 stamina. Declining costs nothing.",
+		  "accept_line": "Pay first. My boundaries stay.",
+		  "decline_line": "Not tonight."
+		},
+		"display_name": "VIP Customer C",
+		"outfit_color": "b59455",
+		"seated": true,
+		"blocking_enemy_id": "",
+		"blocked_dialogue": {
+		  "speaker": "Customer A — friendly",
+		  "message": "I'd like a dance, but that possessed bouncer won't let anyone work. Clear him out first—then we can agree on payment.",
+		  "accept_line": "I'll handle him.",
+		  "decline_line": "I'll come back."
+		},
+		"stamina_cost": 20
+	  }
+	],
+	"distress": {
+	  "audio_path": "res://audio/nia_help.wav",
+	  "heard_flag": "suite_two_help_heard",
+	  "relief_thought": "Finally… Suite 1 is done. I think we can move on now.",
+	  "help_thought": "Help! Help! Somebody help me! That is Nia—from Suite 2. I have to get her out."
+	},
+	"poles": [
+	  {
+		"position": [
+		  650,
+		  520
+		],
+		"base_radius": 28,
+		"height": 190,
+		"shaft_radius": 5,
+		"interaction_distance": 82,
+		"clear_enemy_id": "vip_bouncer"
+	  }
+	],
+	"pole_victory": {
+	  "reward_id": "vip_pole_victory_tips",
+	  "amount": 50,
+	  "rain_seconds": 3
+	},
+	"honey_celebration": {
+	  "flag": "honey_vip_celebrated",
+	  "dancer_name": "Honey",
+	  "dance_seconds": 6,
+	  "walk_speed": 180,
+	  "line": "Yess girl, we cleared the whole floor! Now we can get our money!",
+	  "required_enemy_ids": [
+		"vip_bouncer",
+		"suite_one_shadow_host",
+		"suite_two_evil_customer",
+		"suite_two_guard_1",
+		"suite_two_guard_2",
+		"suite_two_guard_3",
+        "vip_house_mom"
+	  ]
+	},
+	"house_mom": {
+	  "position": [
+		500,
+		510
+	  ],
+	  "revealed_flag": "house_mom_revealed",
+	  "interaction_distance": 80,
+	  "transformation_seconds": 2.5,
+	  "dialogue": {
+		"speaker": "Miss Velvet — house mom",
+		"marker": "?\nHOUSE MOM",
+		"message": "Those girls’ earnings stay with the manager. Keep quiet and maybe I let you work. BOTH spoken replies start the optional fight. Leave / Esc walks away safely.",
+		"accept_line": "Give back our money.",
+		"decline_line": "Nah, bitch—this is our money.",
+		"allow_leave": true
+	  },
+	  "reward": {
+		"id": "vip_house_mom_bonus",
+		"amount": 100,
+		"position": [
+		  500,
+		  510
+		],
+		"collect_distance": 48,
+		"interact_distance": 80
+	  },
+	  "display_name": "Miss Velvet",
+	  "transformation_line": "You should have walked away.",
+	  "celebration_dialogue": {
+		"speaker": "Miss Velvet — house mom",
+		"marker": "?\nHOUSE MOM",
+		"message": "Let Honey have her moment. Come back after her celebration if you want to confront Miss Velvet. No fight starts now.",
+		"accept_line": "Let her finish.",
+		"decline_line": "I’m walking away.",
+		"allow_leave": true
+	  }
+	}
+  },
+  "stamina": {
+	"maximum": 100,
+	"minimum_speed_multiplier": 0.6
+  },
+  "vip_suite_one": {
+	"title": "PRIVATE SUITE 1",
+	"spawn": [
+	  250,
+	  410
+	],
+	"floor_color": "30152d",
+	"objective": "Defeat the shadow host — dodge his beam and projectiles",
+	"return_door": {
+	  "id": "suite_one_to_vip",
+	  "name": "VIP LOUNGE",
+	  "position": [
+		110,
+		350
+	  ],
+	  "target_scene": "res://scenes/vip_room.tscn",
+	  "arrival_position": [
+		1010,
+		420
+	  ],
+	  "unlocked_message": "E: return to VIP",
+	  "label_offset": [
+		-40,
+		-165
+	  ],
+	  "required_key": "",
+	  "always_open": true,
+	  "interaction_distance": 90,
+	  "locked_message": ""
+	},
+	"dancers": [],
+	"doors": [],
+	"tables": [
+	  {
+		"position": [
+		  1010,
+		  580
+		],
+		"base_radius": 30
+	  }
+	],
+	"decorations": [
+	  {
+		"rect": [
+		  430,
+		  310,
+		  670,
+		  330
+		],
+		"color": "47213f"
+	  },
+	  {
+		"rect": [
+		  760,
+		  285,
+		  330,
+		  80
+		],
+		"color": "71355c"
+	  },
+	  {
+		"rect": [
+		  800,
+		  300,
+		  120,
+		  45
+		],
+		"color": "985080"
+	  },
+	  {
+		"rect": [
+		  935,
+		  300,
+		  130,
+		  45
+		],
+		"color": "985080"
+	  }
+	],
+	"signs": [
+	  {
+		"position": [
+		  460,
+		  230
+		],
+		"text": "SUITE 1 • WITHHELD PAY"
+	  },
+	  {
+		"position": [
+		  420,
+		  660
+		],
+		"text": "Slow shots: dodge sideways. The door stays open for retreat."
+	  }
+	],
+	"reward_objective": "Recover the guarded earnings envelope",
+	"complete_objective": "Suite 1 cleared — return to the VIP lounge",
+	"guarded_earnings": {
+	  "id": "suite_one_withheld_pay",
+	  "amount": 150,
+	  "position": [
+		1060,
+		470
+	  ],
+	  "collect_distance": 48,
+	  "interact_distance": 80,
+	  "guard_enemy_id": "suite_one_shadow_host"
+	}
+  },
+  "vip_suite_two": {
+	"title": "PRIVATE SUITE 2",
+	"spawn": [
+	  250,
+	  410
+	],
+	"floor_color": "291323",
+	"objective": "Speak to the private customer",
+	"return_door": {
+	  "id": "suite_two_to_vip",
+	  "name": "VIP LOUNGE",
+	  "position": [
+		110,
+		350
+	  ],
+	  "target_scene": "res://scenes/vip_room.tscn",
+	  "arrival_position": [
+		1010,
+		630
+	  ],
+	  "unlocked_message": "E: return to VIP",
+	  "label_offset": [
+		-40,
+		-165
+	  ],
+	  "required_key": "",
+	  "always_open": true,
+	  "interaction_distance": 90,
+	  "locked_message": ""
+	},
+	"dancers": [
+	  {
+		"active": true,
+		"display_name": "Nia",
+		"position": [
+		  1000,
+		  380
+		],
+		"outfit_color": "72b4e8",
+		"hair_style": "long",
+		"hair_color": "21171b",
+		"hair_accent_color": "5d82c3",
+		"guides_player": false,
+		"interaction_distance": 75,
+		"watched_enemy_id": "suite_two_rescue_cleared",
+		"held_hostage": true,
+		"dialogue": {
+		  "speaker": "Nia — your dancer friend",
+		  "message": "Help! They will not let me leave. That customer and his three guards are possessed. Please get me out of here!",
+		  "accept_line": "I am getting you out.",
+		  "decline_line": "Stay back. I will handle them."
+		},
+		"victory_dialogue": {
+		  "speaker": "Nia — rescued",
+		  "message": "Girl, thank you! You got all four of them. Take the seal and our earnings. I can get back to the lounge now.",
+		  "accept_line": "You are safe now.",
+		  "decline_line": "Meet me downstairs."
+		}
+	  }
+	],
+	"doors": [],
+	"tables": [
+	  {
+		"position": [
+		  1010,
+		  580
+		],
+		"base_radius": 30
+	  }
+	],
+	"decorations": [
+	  {
+		"rect": [
+		  430,
+		  310,
+		  670,
+		  330
+		],
+		"color": "47213f"
+	  },
+	  {
+		"rect": [
+		  760,
+		  285,
+		  330,
+		  80
+		],
+		"color": "71355c"
+	  },
+	  {
+		"rect": [
+		  800,
+		  300,
+		  120,
+		  45
+		],
+		"color": "985080"
+	  },
+	  {
+		"rect": [
+		  935,
+		  300,
+		  130,
+		  45
+		],
+		"color": "985080"
+	  }
+	],
+	"signs": [
+	  {
+		"position": [
+		  460,
+		  230
+		],
+		"text": "SUITE 2 • RESCUE NIA"
+	  },
+	  {
+		"position": [
+		  400,
+		  660
+		],
+		"text": "Four captors. Keep moving. Nia cannot be hurt by bullets."
+	  }
+	],
+	"reward_objective": "Recover the guarded earnings envelope",
+	"complete_objective": "Suite 1 cleared — return to the VIP lounge",
+	"guarded_earnings": {
+	  "id": "suite_two_withheld_pay",
+	  "amount": 200,
+	  "position": [
+		1060,
+		470
+	  ],
+	  "collect_distance": 48,
+	  "interact_distance": 80,
+	  "guard_enemy_id": "suite_two_rescue_cleared",
+	  "guard_hint": "Defeat all four captors first"
+	},
+	"antagonist": {
+	  "position": [
+		880,
+		440
+	  ],
+	  "revealed_flag": "suite_two_customer_revealed",
+	  "interaction_distance": 90,
+	  "transformation_seconds": 2.5,
+	  "dialogue": {
+		"speaker": "Private customer",
+		"marker": "?\nCUSTOMER",
+		"message": "Your friend is staying here. You think you can tell us no?",
+		"accept_line": "Let her go. Now.",
+		"decline_line": "Nia is leaving with me."
+	  }
+	},
+	"seal": {
+	  "id": "manager_seal",
+	  "display_name": "Manager's seal",
+	  "collect_distance": 38
+	},
+	"rescue_clear_id": "suite_two_rescue_cleared",
+	"rescue_enemies": [
+	  {
+		"id": "suite_two_evil_customer",
+		"name": "Evil customer",
+		"position": [
+		  880,
+		  440
+		],
+		"health": 320,
+		"speed": 160,
+		"coat_color": "53213d"
+	  },
+	  {
+		"id": "suite_two_guard_1",
+		"name": "Captor 1",
+		"position": [
+		  1060,
+		  580
+		],
+		"health": 180,
+		"speed": 165,
+		"coat_color": "314d69"
+	  },
+	  {
+		"id": "suite_two_guard_2",
+		"name": "Captor 2",
+		"position": [
+		  710,
+		  610
+		],
+		"health": 180,
+		"speed": 155,
+		"coat_color": "4b3a62"
+	  },
+	  {
+		"id": "suite_two_guard_3",
+		"name": "Captor 3",
+		"position": [
+		  1080,
+		  310
+		],
+		"health": 180,
+		"speed": 170,
+		"coat_color": "395349"
+	  }
+	]
+  },
+  "pole_victory": {
+	"reward_id": "main_pole_victory_tips",
+	"amount": 50,
+	"rain_seconds": 3
+  },
+  "office": {
+	"title": "MANAGER’S OFFICE",
+	"spawn": [
+	  200,
+	  450
+	],
+	"objective": "Confront the three supernatural customers",
+	"opening_thought": "Nia is by the stairs. Let me check on her. We’re leaving together.",
+	"customer_reveal": "“You’re coming home with us.” Their faces split into shadows. Back away — they are transforming!",
+	"manager_intro": "“Every dollar here belongs to me.” Not anymore. Dodge his rush line and leave his slam circle.",
+	"reveal_seconds": 2.0,
+	"escape_goal": 500,
+	"return_door": {
+	  "id": "office_to_vip",
+	  "name": "VIP LOUNGE",
+	  "position": [
+		100,
+		350
+	  ],
+	  "target_scene": "res://scenes/vip_room.tscn",
+	  "arrival_position": [
+		1060,
+		530
+	  ],
+	  "unlocked_message": "E: return to VIP / supplies",
+	  "label_offset": [
+		-130,
+		-165
+	  ],
+	  "required_key": "",
+	  "always_open": true,
+	  "interaction_distance": 90,
+	  "locked_message": ""
+	},
+	"doors": [],
+	"tables": [
+	  {
+		"position": [
+		  680,
+		  290
+		],
+		"base_radius": 34
+	  },
+	  {
+		"position": [
+		  1030,
+		  640
+		],
+		"base_radius": 30
+	  }
+	],
+	"decorations": [
+	  {
+		"rect": [
+		  390,
+		  205,
+		  720,
+		  100
+		],
+		"color": "39223e"
+	  },
+	  {
+		"rect": [
+		  440,
+		  325,
+		  675,
+		  365
+		],
+		"color": "322039"
+	  },
+	  {
+		"rect": [
+		  450,
+		  335,
+		  655,
+		  4
+		],
+		"color": "96735a"
+	  },
+	  {
+		"rect": [
+		  450,
+		  678,
+		  655,
+		  4
+		],
+		"color": "96735a"
+	  },
+	  {
+		"rect": [
+		  470,
+		  210,
+		  100,
+		  65
+		],
+		"color": "151b31"
+	  },
+	  {
+		"rect": [
+		  620,
+		  210,
+		  100,
+		  65
+		],
+		"color": "151b31"
+	  },
+	  {
+		"rect": [
+		  770,
+		  210,
+		  100,
+		  65
+		],
+		"color": "151b31"
+	  },
+	  {
+		"rect": [
+		  920,
+		  210,
+		  100,
+		  65
+		],
+		"color": "151b31"
+	  }
+	],
+	"customers": [
+	  {
+		"id": "office_customer_one",
+		"name": "The Entitled One",
+		"spawn": [
+		  570,
+		  430
+		],
+		"health": 360,
+		"speed": 180,
+		"damage": 20,
+		"range": 92,
+		"warning": 0.42,
+		"recovery": 0.7,
+		"coat": "55213f"
+	  },
+	  {
+		"id": "office_customer_two",
+		"name": "The Collector",
+		"spawn": [
+		  800,
+		  570
+		],
+		"health": 390,
+		"speed": 185,
+		"damage": 22,
+		"range": 95,
+		"warning": 0.42,
+		"recovery": 0.75,
+		"coat": "38234d"
+	  },
+	  {
+		"id": "office_customer_three",
+		"name": "The Last Word",
+		"spawn": [
+		  1020,
+		  420
+		],
+		"health": 420,
+		"speed": 190,
+		"damage": 22,
+		"range": 98,
+		"warning": 0.45,
+		"recovery": 0.7,
+		"coat": "472b48"
+	  }
+	],
+	"manager": {
+	  "id": "supernatural_manager",
+	  "name": "The Manager",
+	  "spawn": [
+		960,
+		420
+	  ],
+	  "health": 1000,
+	  "speed": 175,
+	  "damage": 28,
+	  "range": 120,
+	  "warning": 0.7,
+	  "recovery": 1.0,
+	  "coat": "191322",
+	  "charge_warning": 0.85,
+	  "charge_seconds": 0.55,
+	  "charge_speed": 600,
+	  "charge_damage": 30
+	},
+	"withheld_earnings": {
+	  "id": "manager_withheld_pay",
+	  "amount": 500,
+	  "position": [
+		1120,
+		375
+	  ],
+	  "auto_collect": false,
+	  "visual_style": "staff_bag"
+	},
+	"exit_position": [
+	  1180,
+	  630
+	],
+	"victory": {
+	  "headline": "YOU ESCAPED!",
+	  "tagline": "Your night. Your money. Your way.",
+	  "cheer": "Angel & Honey: “Yess girl! We did it — now take that money home!”"
+	},
+	"ambush_trigger_x": 450,
+	"manager_dialogue": {
+	  "speaker": "The Manager",
+	  "marker": "BOSS\n!",
+	  "message": "You walked into MY office with MY money? Those girls should be grateful I let them work. Choose a reply to confront him. Leave / Esc lets you prepare first.",
+	  "accept_line": "Give us everything you owe.",
+	  "decline_line": "You do not own us.",
+	  "allow_leave": true
+	},
+	"dancers": [
+	  {
+		"active": true,
+		"display_name": "Nia",
+		"position": [
+		  280,
+		  360
+		],
+		"outfit_color": "df8cc8",
+		"hair_style": "long",
+		"hair_color": "21171b",
+		"hair_accent_color": "df8cc8",
+		"guides_player": false,
+		"interaction_distance": 75,
+		"watched_enemy_id": "supernatural_manager",
+		"conversation_flag": "office_nia_spoken",
+		"dialogue": {
+		  "speaker": "Nia — free, thanks to you",
+		  "marker": "FRIENDLY",
+		  "message": "Girl, I am not leaving without you. Those three by the carpet are waiting. Get ready before you approach. The manager keeps ALL our pay in the locked staff closet by the right wall.",
+		  "accept_line": "We are getting every dollar.",
+		  "decline_line": "Stay close to the stairs."
+		},
+		"victory_dialogue": {
+		  "speaker": "Nia — we made it",
+		  "marker": "FRIENDLY",
+		  "message": "You did it! Open the staff-pay closet by the right wall and grab the bag. Your share is in there with everyone’s sealed envelopes. I will get theirs back to the girls. Then we are going home.",
+		  "accept_line": "We are going home together.",
+		  "decline_line": "Let me grab our money."
+		}
+	  }
+	],
+	"nia_victory": {
+	  "completed_flag": "office_nia_victory_done",
+	  "walk_speed": 360,
+	  "dance_seconds": 4.0,
+	  "arrival_line": "Nia: Girl, that’s everybody’s pay! We really did it! Let’s dance!",
+	  "victory_line": "Nia: Every girl gets her money back tonight! We’re going home together!",
+	  "player_spot": [
+		720,
+		550
+	  ],
+	  "nia_spot": [
+		600,
+		550
+	  ],
+	  "floor_center": [
+		660,
+		565
+	  ],
+	  "floor_radius": 175,
+	  "player_walk_speed": 280
+	},
+	"pay_closet": {
+	  "position": [
+		1120,
+		315
+	  ],
+	  "bag_position": [
+		1120,
+		375
+	  ],
+	  "interaction_distance": 85,
+	  "opened_flag": "office_pay_closet_open",
+	  "collected_line": "Nia: Everyone’s envelopes are here! I’ll return theirs. Your $%d share is yours."
+	},
+	"manager_arrival": {
+	  "seconds": 0.7,
+	  "line": "The Manager: You thought I would let you walk out with my money?"
+	}
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "title": "HEELS\nOF HELL",
+  "subtitle": "Escape the club. Recover what you’re owed.",
+  "start_button": "Press Enter to begin",
+  "title_art": "res://assets/characters/protagonist/standing-design-v3.png",
+  "record_note": "Best times stay on this computer or browser. Test runs do not count.",
+  "timer_note": "Run time includes conversations, room travel and celebrations. Paused menus and defeat screens do not count.",
+  "controls": "Arrows: move  •  WASD: shoot  •  E: interact\nMouse + Space / click: shoot  •  P: retry menu"
+}

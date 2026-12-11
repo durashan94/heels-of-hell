@@ -1,0 +1,16 @@
+# Godot rebuilds imported resources and editor caches.
+.godot/
+.DS_Store
+*.log
+
+# Local exports, credentials, and personal environment files.
+/build/
+/submission/
+.env
+.env.*
+!.env.example
+export_credentials.cfg
+.godot/export_credentials.cfg
+*.p12
+*.pfx
+*.keystore

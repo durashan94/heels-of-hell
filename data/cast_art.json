@@ -1,0 +1,283 @@
+{
+  "description": "Approved cast presentation only. Heights in game pixels, feet anchored at actor origin. Combat and interaction settings remain in game_settings.json.",
+  "marker_gap": 14,
+  "assets": {
+    "angel": {
+      "path": "res://assets/characters/angel/standing-preview-v1.png",
+      "height": 112,
+      "portrait_region": [
+        280,
+        0,
+        480,
+        480
+      ]
+    },
+    "jade": {
+      "path": "res://assets/characters/cast-batch-v1/jade.png",
+      "height": 112,
+      "portrait_region": [
+        280,
+        0,
+        480,
+        480
+      ]
+    },
+    "raven": {
+      "path": "res://assets/characters/cast-batch-v1/raven.png",
+      "height": 112,
+      "portrait_region": [
+        280,
+        0,
+        480,
+        480
+      ]
+    },
+    "luna": {
+      "path": "res://assets/characters/cast-batch-v1/luna.png",
+      "height": 112,
+      "portrait_region": [
+        280,
+        0,
+        480,
+        480
+      ]
+    },
+    "honey": {
+      "path": "res://assets/characters/cast-batch-v1/honey.png",
+      "height": 112,
+      "portrait_region": [
+        280,
+        0,
+        480,
+        480
+      ]
+    },
+    "nia": {
+      "path": "res://assets/characters/cast-batch-v1/nia.png",
+      "height": 112,
+      "portrait_region": [
+        280,
+        0,
+        480,
+        480
+      ]
+    },
+    "customer_teal": {
+      "path": "res://assets/characters/cast-batch-v1/customer_teal.png",
+      "height": 108,
+      "portrait_region": [
+        290,
+        20,
+        460,
+        460
+      ]
+    },
+    "customer_blue": {
+      "path": "res://assets/characters/cast-batch-v1/customer_blue.png",
+      "height": 108,
+      "portrait_region": [
+        290,
+        20,
+        460,
+        460
+      ]
+    },
+    "customer_gold": {
+      "path": "res://assets/characters/cast-batch-v1/customer_gold.png",
+      "height": 108,
+      "portrait_region": [
+        290,
+        20,
+        460,
+        460
+      ]
+    },
+    "customer_green": {
+      "path": "res://assets/characters/cast-batch-v1/customer_green.png",
+      "height": 108,
+      "portrait_region": [
+        290,
+        20,
+        460,
+        460
+      ]
+    },
+    "bouncer_main": {
+      "path": "res://assets/characters/cast-batch-v1/bouncer_main.png",
+      "height": 140,
+      "portrait_region": [
+        270,
+        60,
+        500,
+        500
+      ]
+    },
+    "bouncer_vip": {
+      "path": "res://assets/characters/cast-batch-v1/bouncer_vip.png",
+      "height": 148,
+      "portrait_region": [
+        270,
+        60,
+        500,
+        500
+      ]
+    },
+    "shadow_host": {
+      "path": "res://assets/characters/cast-batch-v1/shadow_host.png",
+      "height": 145,
+      "portrait_region": [
+        290,
+        20,
+        460,
+        460
+      ]
+    },
+    "client_human": {
+      "path": "res://assets/characters/cast-batch-v1/client_human.png",
+      "height": 120,
+      "portrait_region": [
+        290,
+        20,
+        460,
+        460
+      ]
+    },
+    "client_monster": {
+      "path": "res://assets/characters/cast-batch-v1/client_monster.png",
+      "height": 135,
+      "portrait_region": [
+        290,
+        20,
+        460,
+        460
+      ]
+    },
+    "guard_human": {
+      "path": "res://assets/characters/cast-batch-v1/guard_human.png",
+      "height": 120,
+      "portrait_region": [
+        290,
+        20,
+        460,
+        460
+      ]
+    },
+    "guard_monster": {
+      "path": "res://assets/characters/cast-batch-v1/guard_monster.png",
+      "height": 132,
+      "portrait_region": [
+        290,
+        20,
+        460,
+        460
+      ]
+    },
+    "velvet_human": {
+      "path": "res://assets/characters/cast-batch-v1/velvet_human.png",
+      "height": 124,
+      "portrait_region": [
+        280,
+        0,
+        480,
+        480
+      ]
+    },
+    "velvet_monster": {
+      "path": "res://assets/characters/cast-batch-v1/velvet_monster.png",
+      "height": 143,
+      "portrait_region": [
+        280,
+        0,
+        480,
+        480
+      ]
+    },
+    "office_entitled": {
+      "path": "res://assets/characters/cast-batch-v1/office_entitled.png",
+      "height": 140,
+      "portrait_region": [
+        290,
+        20,
+        460,
+        460
+      ]
+    },
+    "office_collector": {
+      "path": "res://assets/characters/cast-batch-v1/office_collector.png",
+      "height": 140,
+      "portrait_region": [
+        290,
+        20,
+        460,
+        460
+      ]
+    },
+    "office_lastword": {
+      "path": "res://assets/characters/cast-batch-v1/office_lastword.png",
+      "height": 140,
+      "portrait_region": [
+        290,
+        20,
+        460,
+        460
+      ]
+    },
+    "manager": {
+      "path": "res://assets/characters/cast-batch-v1/manager.png",
+      "height": 174,
+      "portrait_region": [
+        270,
+        60,
+        500,
+        500
+      ]
+    }
+  },
+  "bindings": {
+    "dancers": {
+      "Angel": "angel",
+      "Jade": "jade",
+      "Raven": "raven",
+      "Luna": "luna",
+      "Honey": "honey",
+      "Nia": "nia"
+    },
+    "customers": {
+      "room1_customer_offer": "customer_teal",
+      "room1_customer_b": "customer_blue",
+      "room1_customer_c": "customer_gold",
+      "room1_customer_d": "customer_green",
+      "vip_customer_a": "customer_blue",
+      "vip_customer_b": "customer_teal",
+      "vip_customer_c": "customer_gold"
+    },
+    "enemies": {
+      "main_floor_bouncer": "bouncer_main",
+      "vip_bouncer": "bouncer_vip",
+      "suite_one_shadow_host": "shadow_host",
+      "suite_two_evil_customer": "client_monster",
+      "suite_two_guard_1": "guard_monster",
+      "suite_two_guard_2": "guard_monster",
+      "suite_two_guard_3": "guard_monster",
+      "vip_house_mom": "velvet_monster",
+      "office_customer_one": "office_entitled",
+      "office_customer_two": "office_collector",
+      "office_customer_three": "office_lastword",
+      "supernatural_manager": "manager"
+    },
+    "reveals": {
+      "client": {
+        "normal": "client_human",
+        "revealed": "client_monster"
+      },
+      "guard": {
+        "normal": "guard_human",
+        "revealed": "guard_monster"
+      },
+      "velvet": {
+        "normal": "velvet_human",
+        "revealed": "velvet_monster"
+      }
+    }
+  }
+}

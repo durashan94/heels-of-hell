@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dr0yaukb6bi5p"]
+
+[ext_resource type="Script" uid="uid://cu6xt0niy67lf" path="res://scripts/room.gd" id="1"]
+
+[node name="MovementLab" type="Node2D" unique_id=472967622]
+script = ExtResource("1")

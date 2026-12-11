@@ -1,0 +1,9 @@
+{
+  "asset_path": "res://assets/characters/angel/standing-preview-v1.png",
+  "height": 112,
+  "protagonist_position": [420, 440],
+  "current_angel_position": [660, 440],
+  "candidate_position": [880, 440],
+  "marker_gap": 12,
+  "marker_color": "8affdf"
+}
